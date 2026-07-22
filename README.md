@@ -24,7 +24,7 @@ Figura 1: Gráfico final destacando Pernambuco e os extremos comportamentais em 
 
 Ao isolar os dados e olhar de perto para Pernambuco, encontrei 3 insights principais:
 
-1. **Exposição acima da media regional:** Enquanto na média do Nordeste **28,3%** dos alunos passam a semana sem comprar de ambulantes, em Pernambuco esse número cai para **24,0%** (o menor índice da região). Isso significa que os estudantes pernambucanos estão mais expostos a esse mercado do que a média dos estados vizinhos.
+1. **Exposição acima da média regional:** Enquanto na média do Nordeste **28,3%** dos alunos passam a semana sem comprar de ambulantes, em Pernambuco esse número cai para **24,0%** (o menor índice da região). Isso significa que os estudantes pernambucanos estão mais expostos a esse mercado do que a média dos estados vizinhos.
    
 2. **Consumo frequente (alerta):** Quase 1 em cada 5 estudantes pernambucanos (**19,6%**) declararam consumir nesses locais **3 dias ou mais por semana**, colocando o estado no segundo maior consumo recorrente no Nordeste.
    
