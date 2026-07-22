@@ -63,10 +63,3 @@ Figura 3: Processo de Limpeza e Tratamento (Data Cleaning) Capitais do Nordeste 
     ![Limpeza Final e Formula](formula-media.png)   
 Figura 4: Tabela Final (Extremos Selecionados) e estruturada para o gráfico / Cálculo da média regional utilizado como linha de referência no estudo.
 
-Como Replicar este Projeto
-
-1-	Baixe o arquivo pense_2024_analise_pernambuco_tratada.xlsx disponível neste repositório.
-2-	Abra a aba Dados_Tratados.
-3-	Selecione as colunas de estados e os dois extremos usando Ctrl + Clique.
-4-	Insira um Gráfico de Colunas Agrupadas no Excel e aplique o tema escuro.
-5-  Documento disponivel em Word Documentacao_Projeto_PeNSE.docx
