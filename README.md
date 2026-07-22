@@ -53,6 +53,7 @@ Figura 2: Estrutura inicial dos dados brutos baixados do site do IBGE.
 * **2.1 Isolamento exclusivo:** Filtragem aplicada exclusivamente para as capitais do Nordeste.
 
 ![Tabela Inicial](limpeza-grafico.png)
+
 Figura 3: Processo de Limpeza e Tratamento (Data Cleaning) Capitais do Nordeste com todas as colunas de frequência no percentual.
    
 * **2.2 Base final estruturada para o gráfico e Validação Estatística:**
